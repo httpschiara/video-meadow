@@ -19,12 +19,6 @@ The interface includes:
 
 ## Quick start 🚜
 
-If the virtual environment already exists:
-
-```powershell
-venv\Scripts\python.exe download_videos.py
-```
-
 To create a new environment from scratch:
 
 ```powershell
